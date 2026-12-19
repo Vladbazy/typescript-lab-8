@@ -1,0 +1,15 @@
+{
+  "name": "typescript-lab-8",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Лабораторная работа №8 — основы TypeScript в Node.js",
+  "type": "module",
+  "scripts": {
+    "check": "tsc -p tsconfig.json --noEmit",
+    "build": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
